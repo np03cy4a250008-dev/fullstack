@@ -11,7 +11,9 @@ function formatDuration($weeks) {
 function getCoursesByLevel($courses, $level) {
     return array_filter(
         $courses,
-        fn($course) => $course["level"] === $level
+        function($course) use ($level) {
+            return $course["level"] === $level;
+        }
     );
 }
 
@@ -34,3 +36,4 @@ function getTotalWeeks($courses) {
         0
     );
 }
+

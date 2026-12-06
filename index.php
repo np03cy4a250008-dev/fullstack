@@ -7,7 +7,7 @@ require_once 'functions.php';
       "image" => "webdev.jpg",
       "alt" => "web development image",
       "category" => "Documentation",
-      "level" => "Beginner course",
+      "level" => "Beginner Course",
       "Length"=> 8 
     ],
     [
@@ -34,7 +34,7 @@ require_once 'functions.php';
       "image" => "networking.jpg",
       "alt" => "web development image",
       "category" => "Documentation",
-      "level" => "Beginner course",
+      "level" => "Beginner Course",
       "Length"=> 3 
     ],
     [
@@ -57,7 +57,7 @@ require_once 'functions.php';
     ]
   ];
   $beginnerCourses = getCoursesByLevel($resources, "Beginner Course");
-  $courseSummaries = getCourseSummaries($resources);
+   $courseSummaries = getCourseSummaries($resources);
   $totalWeeks = getTotalWeeks($resources);
 //   $beginnerCourses = array_filter(
 //   $resources,
