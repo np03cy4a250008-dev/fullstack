@@ -1,0 +1,145 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    background-color: #E2E0C8;
+}
+
+header{
+    display:flex;
+    justify-content: space-around;
+    background-color: #4E635E;
+    align-items: center;
+}
+
+header img{
+    width:200px;
+}
+
+header h1{
+    font-size:70px;
+    margin: 0;
+}
+ header p{
+    font-size: 20px;
+    margin-top: 0px;
+ }
+ .nav-links{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+ }
+
+ .nav-links a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+ }
+
+.main-content{
+    width: 90%;
+    display:flex;
+    justify-content: space-around;
+    margin: 0 auto;
+    gap: 50px;
+}
+#resources{
+    flex: 3;
+
+}
+.welcome{
+    font-size: 20px;
+    justify-items: center;
+    flex:1;
+}
+#resources h1{
+    font-size: 40px;
+}
+.welcome h2{
+     margin-top: 35px;
+
+}
+.welcome p{
+    padding-left: 10px;
+    text-align: justify;
+}
+
+.courses-container{
+    width:80%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:30px;
+    padding: 0px;
+}
+
+.card img{
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+    opacity: 80%;
+}
+.card{
+    background-color: #86B49E;
+    border-radius: 15px;
+    text-align: center;
+    height: 300px;
+    width:auto;
+     border: 3px solid black;
+}
+#Features{
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    margin: auto;
+}
+
+#Features h2{
+    font-size: 40px;
+    margin-top: 50px;
+}
+#list h2{
+    font-size: 40px;
+}
+.summaries, .totallength{
+    list-style: none;
+    padding: 20px 100px;
+    background-color: #D4C4A8;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+.list-container{
+    padding: 0;
+}
+.media video{
+    border-radius: 20px;
+    border: 3px solid black;
+}
+/* Beginner Courses Section */
+
+#beginner-course {
+    width: 80%;
+    margin: 30px auto;
+    display: flex;
+    gap: 25px;
+}
+#beginner-course .card {
+    background-color: #86B49E;
+    border-radius: 15px;
+    text-align: center;
+    height: 300px;
+    width:auto;
+     border: 3px solid black;
+}
+
+#beginner-course .card img {
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+    opacity: 80%;
+}
+#contact{
+    display:flex;
+    justify-content: space-around;
+    background-color: #4E635E;
+    align-items: center;
+}
