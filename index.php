@@ -170,17 +170,22 @@ require_once 'functions.php';
             </section>
 
             <section id="beginner-course">
-                <h2>Beginner Courses</h2>
+                <h2 >Beginner Courses</h2>
+
+
+                <div class="courses-container">
+
                 <?php foreach ($beginnerCourses as $resource): ?>
-  <article class="card">
-    <h2><?= $resource["title"] ?></h2>
-    <img src="<?= $resource["image"] ?>" alt="<?= $resource["alt"] ?>">
-    <p><?= $resource["description"] ?></p>
-    <span><?= $resource["category"] ?></span>
-    <span><?= $resource["level"] ?></span>
-    <span><?= $resource["Length"] ?></span>
-  </article>
-<?php endforeach; ?>
+                  <article class="card">
+                    <h2><?= $resource["title"] ?></h2>
+                    <img src="<?= $resource["image"] ?>" alt="<?= $resource["alt"] ?>">
+                    <p><?= $resource["description"] ?></p>
+                    <span><?= $resource["category"] ?></span>
+                    <span><?= $resource["level"] ?></span>
+                    <span><?= $resource["Length"] ?></span>
+                  </article>
+                <?php endforeach; ?>
+                </div>
             </section>
 
         
@@ -197,4 +202,3 @@ require_once 'functions.php';
 
 </body>
 </html>
-

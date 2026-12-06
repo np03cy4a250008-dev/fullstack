@@ -117,11 +117,9 @@ header h1{
 /* Beginner Courses Section */
 
 #beginner-course {
-    width: 80%;
+    width: 90%;
     margin: 30px auto;
-    display: flex;
-    gap: 25px;
-}
+   }
 #beginner-course .card {
     background-color: #86B49E;
     border-radius: 15px;
