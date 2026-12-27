@@ -1,0 +1,181 @@
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #E2E0C8;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-around;
+    background-color: #4E635E;
+    align-items: center;
+}
+
+header img {
+    width: 200px;
+}
+
+header h1 {
+    font-size: 70px;
+    margin: 0;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+/* Navigation */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+
+/* Main Content */
+.main-content {
+    width: 100%;
+}
+
+/* Courses and Welcome side by side */
+.top-content {
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+/* Learning Resources */
+#resources {
+    flex: 3;
+    min-width: 0;
+}
+
+#resources h1 {
+    font-size: 40px;
+}
+
+/* Welcome Section */
+.welcome {
+    flex: 1;
+    min-width: 0;
+    font-size: 20px;
+    justify-items: center;
+}
+
+.welcome h2 {
+    margin-top: 35px;
+}
+
+.welcome p {
+    padding-left: 10px;
+    text-align: justify;
+}
+
+/* Course Cards */
+.courses-container {
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 0;
+}
+
+.card {
+    background-color: #86B49E;
+    border-radius: 15px;
+    text-align: center;
+    height: 300px;
+    width: auto;
+    border: 3px solid black;
+}
+
+.card img {
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+    opacity: 80%;
+}
+
+/* Features Section */
+#Features {
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    margin: auto;
+    gap: 30px;
+}
+
+#Features h2 {
+    font-size: 40px;
+    margin-top: 50px;
+}
+
+/* Course at a Glance */
+#list h2 {
+    font-size: 40px;
+}
+
+.summaries,
+.totallength {
+    list-style: none;
+    padding: 20px 100px;
+    background-color: #D4C4A8;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+
+.list-container {
+    padding: 0;
+}
+
+/* Video */
+.media video {
+    border-radius: 20px;
+    border: 3px solid black;
+}
+
+/* Beginner Courses Section */
+#beginner-course {
+    width: 90%;
+    margin: 30px auto;
+}
+
+#beginner-course .card {
+    background-color: #86B49E;
+    border-radius: 15px;
+    text-align: center;
+    height: 300px;
+    width: auto;
+    border: 3px solid black;
+}
+
+#beginner-course .card img {
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+    opacity: 80%;
+}
+
+/* Footer */
+#contact {
+    display: flex;
+    justify-content: space-around;
+    background-color: #4E635E;
+    align-items: center;
+}

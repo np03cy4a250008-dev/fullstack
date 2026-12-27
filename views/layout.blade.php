@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>@yield('title', 'Learnova')</title>
+
+<link rel="stylesheet" href="/style.css"></head>
+
+<body>
+
+    @include('partials.header')
+
+    <main id="home">
+        @yield('content')
+    </main>
+
+    @include('partials.footer')
+
+</body>
+</html>
